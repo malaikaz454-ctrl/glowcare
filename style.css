@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #4b3039;
+    background: #fff8fb;
+}
+
+/* ================= NAVBAR ================= */
+
+header {
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 3px 20px rgba(214, 107, 140, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+}
+
+.logo {
+    color: #d96b91;
+    font-size: 29px;
+    font-family: Georgia, serif;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #68444f;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d96b91;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+
+    background:
+        radial-gradient(circle at 85% 30%, #ffd6e5, transparent 30%),
+        linear-gradient(135deg, #fff1f6, #ffe0eb);
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.small-title {
+    color: #d45d86;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    color: #713f4d;
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #765863;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 15px 32px;
+    background: linear-gradient(135deg, #e889a8, #cf5d83);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(207, 93, 131, 0.25);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(207, 93, 131, 0.35);
+}
+
+
+/* ================= HERO BEAUTY CARD ================= */
+
+.hero-image {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.beauty-card {
+    width: 340px;
+    height: 400px;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #ffe7ef
+    );
+
+    border-radius: 180px 180px 35px 35px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 20px 45px rgba(190, 92, 123, 0.18),
+        inset 0 0 30px rgba(255,255,255,0.8);
+
+    font-size: 75px;
+}
+
+.beauty-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-top: 20px;
+    color: #71404f;
+}
+
+.beauty-card p {
+    font-size: 15px;
+    color: #b15c79;
+}
+
+
+/* ================= GENERAL SECTIONS ================= */
+
+.section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section h2,
+.tips-section h2,
+.contact h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #713f4d;
+    margin-bottom: 15px;
+}
+
+.section-text {
+    color: #98717d;
+    margin-bottom: 45px;
+}
+
+
+/* ================= SKINCARE CARDS ================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 35px 20px;
+    border-radius: 25px;
+
+    border: 1px solid #f9d7e2;
+
+    box-shadow:
+        0 8px 25px rgba(214, 107, 140, 0.10);
+
+    transition: 0.35s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #fff1f6;
+    box-shadow:
+        0 15px 30px rgba(214, 107, 140, 0.20);
+}
+
+.card-icon {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #c85f82;
+    margin-bottom: 12px;
+    font-family: Georgia, serif;
+}
+
+.card p {
+    color: #80616b;
+    line-height: 1.6;
+}
+
+
+/* ================= FACIAL CARE ================= */
+
+.facial-section {
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffe2ec
+    );
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.step {
+    background: rgba(255,255,255,0.85);
+    padding: 32px;
+    border-radius: 25px;
+    border: 1px solid #f8ccda;
+    transition: 0.3s;
+}
+
+.step:hover {
+    transform: scale(1.04);
+}
+
+.step span {
+    display: block;
+    color: #d36187;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.step h3 {
+    color: #744250;
+    margin-bottom: 10px;
+}
+
+
+/* ================= MAKEUP ================= */
+
+.makeup-cards .card {
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #fff0f5
+    );
+}
+
+
+/* ================= BEAUTY TIPS ================= */
+
+.tips-section {
+    padding: 90px 8%;
+    text-align: center;
+    background: #fbd9e5;
+}
+
+.tips {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.tips div {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 25px;
+    width: 30%;
+
+    box-shadow: 0 8px 25px rgba(190, 80, 120, 0.12);
+}
+
+.tips h3 {
+    color: #c45d80;
+    margin-bottom: 12px;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff8fb;
+}
+
+.contact p {
+    margin: 15px 0 25px;
+    color: #80616b;
+}
+
+.contact button {
+    border: none;
+    padding: 15px 35px;
+
+    background: linear-gradient(
+        135deg,
+        #e889a8,
+        #cf5d83
+    );
+
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+
+    box-shadow: 0 8px 20px rgba(207,93,131,0.25);
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #6b3e4b;
+    color: white;
+    text-align: center;
+    padding: 28px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 12px;
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image {
+        margin-top: 45px;
+    }
+
+    .cards,
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tips {
+        flex-direction: column;
+    }
+
+    .tips div {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 50px 6%;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .cards,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .beauty-card {
+        width: 280px;
+        height: 340px;
+    }
+}
+.hero-image img {
+    width: 360px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 180px 180px 30px 30px;
+    box-shadow: 0 20px 45px rgba(190, 92, 123, 0.25);
+}
